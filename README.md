@@ -1,4 +1,4 @@
-# ConsoleMVC PoC
+# ConsoleMVC
 
 S-Semi 반도체 시료 생산주문관리 시스템(SampleOrderSystem) 본 프로젝트 구현에 앞서,
 Model / View / Controller 계층이 명확히 분리되는지 검증하기 위한 콘솔 기반 PoC이다.
